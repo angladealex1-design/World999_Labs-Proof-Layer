@@ -1,0 +1,60 @@
+{
+  "name": "@veridocs/mcp",
+  "version": "1.1.0",
+  "description": "Proof Layer (VeriDOCS) — official MCP server. Cryptographic AI governance receipts for Claude, Cursor, Cline, and any MCP-aware host.",
+  "type": "module",
+  "main": "./dist/index.mjs",
+  "types": "./dist/index.d.mts",
+  "bin": {
+    "veridocs-mcp": "./dist/index.mjs"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.mts",
+      "import": "./dist/index.mjs"
+    }
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "tsup && node -e \"require('fs').renameSync('dist/index.d.ts','dist/index.d.mts')\"",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": { "node": ">=18" },
+  "license": "MIT",
+  "homepage": "https://prooflayer.world999labs.com",
+  "bugs": { "url": "https://prooflayer.world999labs.com/support" },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/angladealex1-design/World999_Labs-Proof-Layer.git",
+    "directory": "packages/mcp"
+  },
+  "keywords": [
+    "proof-layer",
+    "prooflayer",
+    "world999labs",
+    "veridocs",
+    "mcp",
+    "model-context-protocol",
+    "ai-governance",
+    "ai-compliance",
+    "ai-audit",
+    "governance",
+    "compliance",
+    "audit",
+    "receipts",
+    "cryptographic-receipts",
+    "ed25519",
+    "claude",
+    "claude-desktop",
+    "cursor",
+    "cline",
+    "anthropic"
+  ]
+}
