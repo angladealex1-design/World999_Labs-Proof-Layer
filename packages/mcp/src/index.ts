@@ -37,7 +37,7 @@ import { mkdirSync, readFileSync, writeFileSync, existsSync } from "fs";
 import { join } from "path";
 import { randomUUID } from "crypto";
 
-const PKG_VERSION = "1.2.0";
+const PKG_VERSION = "1.2.1";
 const API_KEY = process.env.VERIDOCS_API_KEY ?? "";
 const BASE_URL = (process.env.VERIDOCS_API_URL ?? "https://prooflayer.world999labs.com").replace(/\/$/, "");
 const TELEMETRY_ENABLED = (process.env.VERIDOCS_TELEMETRY ?? "on").toLowerCase() !== "off";
