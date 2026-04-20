@@ -6,7 +6,7 @@ Drop signed, hash-chained, independently verifiable receipts into Claude Desktop
 > Built by [WORLD999_LABS](https://prooflayer.world999labs.com). Also known as VeriDOCS (legacy scope name on npm).
 
 ```bash
-npx -y @veridocs/mcp@1.0.2
+npx -y @veridocs/mcp@1.1.0
 ```
 
 ---
@@ -33,7 +33,7 @@ Add this block to `~/Library/Application Support/Claude/claude_desktop_config.js
   "mcpServers": {
     "veridocs": {
       "command": "npx",
-      "args": ["-y", "@veridocs/mcp@1.0.2"],
+      "args": ["-y", "@veridocs/mcp@1.1.0"],
       "env": {
         "VERIDOCS_API_KEY": "vd_live_...",
         "VERIDOCS_API_URL": "https://prooflayer.world999labs.com"
@@ -122,7 +122,7 @@ Before any consequential action — sending email, modifying data, executing pay
 
 ## Verification
 
-Receipts are independently verifiable using only Ed25519 standard library calls and the public key at `https://veridocs.dev/v1/public-key`. No SDK or account required. See the main [Proof Layer repo](https://veridocs.dev) for the full verification protocol and offline tooling.
+Receipts are independently verifiable using only Ed25519 standard library calls and the public key at `https://prooflayer.world999labs.com/v1/public-key`. No SDK or account required. See the main [Proof Layer repo](https://github.com/angladealex1-design/World999_Labs-Proof-Layer) for the full verification protocol and offline tooling.
 
 ---
 
@@ -130,4 +130,4 @@ Receipts are independently verifiable using only Ed25519 standard library calls 
 
 MIT — © WORLD999_LABS
 
-Built by [Proof Layer](https://veridocs.dev).
+Built by [Proof Layer](https://prooflayer.world999labs.com).
